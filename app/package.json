@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.70.1",
-    "@cloudflare/workers-types": "^4.20250430.0",
+    "@cloudflare/workers-types": "^5.20261125.1",
     "@tabler/icons-react": "^3.31.0",
     "@types/node": "^26",
     "@types/react": "^19",
