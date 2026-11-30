@@ -1,18 +1,19 @@
 {
   "name": "uuidgen-dev",
   "private": true,
-  "version": "1.0.0",
-  "workspaces": [
-    "pages",
-    "workers"
-  ],
+  "type": "module",
   "scripts": {
-    "pages:start": "cd pages && npm start",
-    "format": "pnpm biome format --write .",
-    "lint": "pnpm biome lint --write .",
-    "check": "pnpm biome check --write ."
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "biome check --write ."
+  },
+  "dependencies": {
+    "hono": "^4"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9"
+    "@biomejs/biome": "2.6.9",
+    "@cloudflare/workers-types": "^5.20261125.1",
+    "typescript": "^7",
+    "wrangler": "^4.14.0"
   }
 }

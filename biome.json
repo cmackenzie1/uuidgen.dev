@@ -1,7 +1,7 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
   "files": {
-    "includes": ["**", "!**/node_modules", "!**/.wrangler", "!**/dist", "!**/routeTree.gen.ts"]
+    "includes": ["**", "!**/node_modules", "!**/.wrangler", "!**/dist"]
   },
   "formatter": {
     "enabled": true,

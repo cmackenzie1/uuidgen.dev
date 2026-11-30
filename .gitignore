@@ -307,3 +307,4 @@ $RECYCLE.BIN/
 # End of https://www.toptal.com/developers/gitignore/api/linux,macos,windows,intellij+all,visualstudiocode,node
 
 pages/public/
+.wrangler/

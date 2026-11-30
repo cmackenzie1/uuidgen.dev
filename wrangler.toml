@@ -1,12 +1,9 @@
 #:schema node_modules/wrangler/config-schema.json
 name = "uuidgen-nextjs"
-main = "@tanstack/react-start/server-entry"
-
+main = "index.ts"
 compatibility_date = "2026-11-27"
-compatibility_flags = ["nodejs_compat"]
 
 account_id = "f5686db3c4f5b3e38b8f15b0561a28a8"
 routes = [{ pattern = "uuidgen.dev", custom_domain = true }]
 
-# Minification helps to keep the Worker bundle size down and improve start up time.
 minify = true
